@@ -1,0 +1,9 @@
+awb,origin,destination,pieces,weight_kg,consignee,flight,status,customs_status,last_update
+235-10000011,PVG,GYD,12,384.5,Caspian Parts LLC (fake),TK 6512,Arrived,Awaiting documents,2026-12-15 08:40
+235-10000022,IST,GYD,3,57.0,Baku Medical Supply (fake),TK 332,In transit,Not started,2026-12-16 06:10
+235-10000033,CAN,GYD,40,1100.0,Absheron Electronics (fake),TK 6420,Arrived,Released,2026-12-14 17:25
+235-10000044,FRA,GYD,1,12.3,Nizami Books (fake),TK 1590,Booked,Not started,2026-12-16 09:00
+235-10000055,HKG,GYD,8,210.0,Ganja Textiles (fake),TK 6630,Arrived,Inspection,2026-12-15 13:05
+235-10000066,PEK,GYD,25,640.0,Sumgait Tools (fake),TK 6488,Arrived,Duties unpaid,2026-12-13 10:30
+235-10000077,DXB,GYD,2,35.5,Shirvan Cosmetics (fake),TK 760,In transit,Not started,2026-12-16 04:55
+235-10000088,PVG,GYD,60,1820.0,Lankaran Agro (fake),TK 6512,Arrived,Released,2026-12-12 21:15

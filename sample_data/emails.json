@@ -1,0 +1,6 @@
+[
+  {"from": "ops@caspian-parts.example", "subject": "Status of our cargo", "body": "Hello, could you please tell me when AWB 235-10000011 (12 pcs) will be cleared? We need the parts urgently. Thanks, Elvin"},
+  {"from": "logistics@absheron-electronics.example", "subject": "AWB 235 1000 0033 pickup", "body": "Hi team, is our shipment 235-10000033 ready for pickup today? Regards, Nigar"},
+  {"from": "buyer@sumgait-tools.example", "subject": "Why is our cargo stuck?", "body": "Good morning. Our 25 pieces under air waybill 23510000066 are still not released. What do we need to do?"},
+  {"from": "info@unknown-company.example", "subject": "Question", "body": "Hello, I want to know the price for shipping 100 kg from Istanbul to Baku."}
+]
