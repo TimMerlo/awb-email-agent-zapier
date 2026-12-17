@@ -8,12 +8,13 @@ It uses the same fake data and the same 4 test emails, so the two tools can be c
 
 > **All data in this project is fake** (companies, AWBs, flights and emails).
 
-## Demo video (1:45)
+## Demo video (1:59)
 
-https://github.com/user-attachments/assets/28042899-3ebe-43cc-ae89-80e6b21da25f
+https://github.com/user-attachments/assets/f259729c-816a-4390-a064-9154ba82a7af
 
 An email comes in, AI finds the AWB, the shipment is looked up,
-and a reply is drafted for a person to check (fake data, AI voice).
+and a reply is drafted for a person to check.
+Automation developed by Teymur Adigozalov. Fake data, AI voice.
 
 ![Zap](docs/zap.png)
 
