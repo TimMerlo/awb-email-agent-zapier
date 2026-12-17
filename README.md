@@ -8,6 +8,13 @@ It uses the same fake data and the same 4 test emails, so the two tools can be c
 
 > **All data in this project is fake** (companies, AWBs, flights and emails).
 
+## Demo video (1:45)
+
+[![Watch the demo video](docs/demo_thumbnail.png)](docs/demo.mp4)
+
+Click the image to watch: an email comes in, AI finds the AWB, the shipment is looked up,
+and a reply is drafted for a person to check (fake data, AI voice).
+
 ![Zap](docs/zap.png)
 
 ## What it does
