@@ -10,7 +10,7 @@ It uses the same fake data and the same 4 test emails, so the two tools can be c
 
 ## Demo video (1:59)
 
-https://github.com/user-attachments/assets/f259729c-816a-4390-a064-9154ba82a7af
+https://github.com/user-attachments/assets/2cc89aa9-0744-4dba-9248-587bf8bab680
 
 An email comes in, AI finds the AWB, the shipment is looked up,
 and a reply is drafted for a person to check.
